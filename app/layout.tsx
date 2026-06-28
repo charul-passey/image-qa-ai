@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bias Detector",
-  description: "AI-powered job description analyzer that flags biased and exclusionary language",
+  title: "Image Chat AI",
+  description: "Upload images and ask questions across all of them using AI vision analysis",
 };
 
 export default function RootLayout({
